@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kayleigh Zoë James - CV</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #60a5fa);
+      color: #fff;
+      padding: 5rem 0;
+      text-align: center;
+    }
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 1rem;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 0.5rem; animation: fadeIn 1s ease-in; }
+    header p { margin-bottom: 1rem; font-size: 1.1rem; }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    header nav a:hover { color: #ffd700; }
+
+    @keyframes fadeIn { from {opacity:0} to {opacity:1} }
+
+    /* Sections */
+    section {
+      padding: 2rem;
+      border-radius: 10px;
+      margin-bottom: 3rem;
+    }
+    .section-light { background: #f0f4ff; }
+    .section-dark { background: #fff; }
+
+    h2 {
+      color: #1e3a8a;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #1e3a8a;
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    /* Cards */
+    .card {
+      background: #fff;
+      border-left: 4px solid #1e3a8a;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+    .card.visible { opacity: 1; transform: translateY(0); }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.2); }
+
+    /* Skills */
+    .skills { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills li {
+      background: #1e3a8a;
+      color: #fff;
+      padding: 7px 15px;
+      border-radius: 20px;
+      font-size: 0.95rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      background-color: #1e3a8a;
+      color: #fff;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+      margin-top: 10px;
+    }
+    .btn:hover { background-color: #60a5fa; }
+
+    footer {
+      background: #1e3a8a;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    /* Projects grid */
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .projects .card { border-left-color: #60a5fa; }
+
+    /* Responsive */
+    @media(max-width:768px) {
+      .skills { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="profile.jpg" alt="Kayleigh Zoë James">
+  <h1>Kayleigh Zoë James</h1>
+  <p>Computer Science Student | Aspiring Software Developer</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section id="about" class="section-light">
+    <h2><i class="fas fa-user"></i> About Me</h2>
+    <div class="card">
+      <p>Hi, I’m Kayleigh, a final-year Computer Science and Information Technology student passionate about solving real-world problems through technology. I enjoy building projects that challenge me and help me grow. I’m seeking a graduate program or internship where I can contribute, gain hands-on experience, and work on innovative solutions that make an impact.</p>
+      <a href="Kayleigh Zoe James CV.pdf" download class="btn">Download CV</a>
+    </div>
+  </section>
+
+  <section id="education" class="section-dark">
+    <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+    <div class="card">
+      <h3>BSc Computer Science and Information Technology – UKZN</h3>
+      <p><em>2022 – 2025</em></p>
+      <p>Final-year student, awarded Dean's Commendation in semester one. Learned Python, Java, C#, and C++ programming, as well as logic, data structures, algorithms, systems analysis, and project management. Ranked in the top 15% of the field and active member of the Tech Society.</p>
+    </div>
+  </section>
+
+  <section id="experience" class="section-light">
+    <h2><i class="fas fa-briefcase"></i> Experience</h2>
+    <div class="card">
+      <h3>Tutoring – University of KwaZulu-Natal</h3>
+      <p><em>2023 – Present</em></p>
+      <p>Assisting first-year students in COMP107, COMP100, COMP102, ISTN101, and ISTN103. Support students in learning programming, logic, and computer science concepts while fostering a collaborative environment.</p>
+    </div>
+    <div class="card">
+      <h3>QuantifyYourFuture Virtual Internship – SAGEA</h3>
+      <p><em>January 2024 – February 2024</em></p>
+      <p>Worked on real-life projects with Absa, FirstRand, FNB, and Nedbank. Gained experience in data exploration, interpretation, modeling, and visualization. Developed critical thinking, creativity, collaboration, and communication skills through team-based projects.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="section-dark">
+    <h2><i class="fas fa-code"></i> Skills</h2>
+    <ul class="skills">
+      <li>C#</li>
+      <li>C++</li>
+      <li>Java</li>
+      <li>VB</li>
+      <li>SQL</li>
+      <li>Python</li>
+      <li>HTML/CSS</li>
+      <li>.NET Framework</li>
+    </ul>
+  </section>
+
+  <section id="projects" class="section-light">
+    <h2><i class="fas fa-laptop-code"></i> Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Sales, Inventory Tracking and Order Scheduling System</h3>
+        <p><em>2025</em></p>
+        <p>Designed a system to automatically track inventory and update stamp orders through all production stages. Implemented database-driven workflow and user roles.</p>
+        <p><strong>Technologies:</strong> C#, SQL Server, Windows Forms</p>
+      </div>
+      <div class="card">
+        <h3>Wisdome Quest Quiz Game</h3>
+        <p><em>2024</em></p>
+        <p>Developed a general knowlege quiz game that included 3 levels (Easy, Medium and Hard) as well as a rock, paper, scissors mini game. The quiz was centered around a storyline to save a fantasy land by achieving minimum 80% in the quiz.</p>
+        <p><strong>Technologies:</strong> C++, qt</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-dark">
+    <h2><i class="fas fa-envelope"></i> Contact</h2>
+    <div class="card">
+      <p>Email: <a href="mailto:kayleighzoejames27@gmail.com">kayleighzoejames27@gmail.com</a></p>
+      <p>LinkedIn: <a href="#">www.linkedin.com/in/kayleigh-james-a69b39259</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2025 Kayleigh Zoë James</p>
+</footer>
+
+<script>
+  // Animate cards on scroll
+  const cards = document.querySelectorAll('.card');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.1 });
+  cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
