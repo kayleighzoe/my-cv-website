@@ -52,7 +52,7 @@ export const experience: Experience[] = [
     location: 'Durban, KwaZulu-Natal',
     period: 'Aug 2023 – Nov 2024',
     start: '2023-08',
-    end: '2024-11',
+    end: '2025-11',
     description:
       'Helped first-year students in COMP107, COMP100, COMP102 and ISTN103 grasp concepts in the foundations of computer science and programming, troubleshoot logic issues in activities and foster a supportive learning environment.',
   },
