@@ -3,6 +3,8 @@ export type Experience = {
   role: string
   location: string
   period: string
+  start: string // YYYY-MM
+  end: string // YYYY-MM, last month included
   description: string
 }
 
@@ -39,6 +41,8 @@ export const experience: Experience[] = [
     role: 'Apprentice Software Developer',
     location: 'Durban, KwaZulu-Natal',
     period: 'Jan 2026 – Dec 2026',
+    start: '2026-01',
+    end: '2026-12',
     description:
       'Completed a software development apprenticeship, including bootcamps in Agile Methodologies, Test Fundamentals, Business Analysis, Coding, Automation Testing, DevOps, SecOps and Professional Skills. Joined an enterprise team working on a commercial WiFi captive portal product in production: designed test cases, executed manual tests and logged defects, built an end-to-end Cypress automation suite covering the portal’s data capture, video, survey and voucher flows, and delivered backend work on a new feature plus backend refactoring in the .NET API, including database migration scripts and endpoints.',
   },
@@ -47,6 +51,8 @@ export const experience: Experience[] = [
     role: 'Tutor/Demonstrator',
     location: 'Durban, KwaZulu-Natal',
     period: 'Aug 2023 – Nov 2024',
+    start: '2023-08',
+    end: '2024-11',
     description:
       'Helped first-year students in COMP107, COMP100, COMP102 and ISTN103 grasp concepts in the foundations of computer science and programming, troubleshoot logic issues in activities and foster a supportive learning environment.',
   },
@@ -55,6 +61,8 @@ export const experience: Experience[] = [
     role: 'Virtual Intern',
     location: 'Durban, KwaZulu-Natal',
     period: 'Jan 2024 – Feb 2024',
+    start: '2024-01',
+    end: '2024-02',
     description:
       'Team-based projects facilitated by Absa, FirstRand, FNB and Nedbank, with exposure to data framing, exploration, interpretation, modelling and visualisation. Developed critical thinking, creativity, collaboration and communication skills.',
   },
