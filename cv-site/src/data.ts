@@ -50,7 +50,7 @@ export const experience: Experience[] = [
     organisation: 'University of KwaZulu-Natal',
     role: 'Tutor/Demonstrator',
     location: 'Durban, KwaZulu-Natal',
-    period: 'Aug 2023 – Nov 2024',
+    period: 'Aug 2023 – Nov 2025',
     start: '2023-08',
     end: '2025-11',
     description:
